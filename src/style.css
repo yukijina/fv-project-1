@@ -165,6 +165,96 @@ hr {
   padding-bottom: 0.2rem;
 }
 
+/* Hamburger Button */
+.hamburger__wrapper {
+  display: none;
+}
+.hamburger {
+  width: 24px;
+  height: 24px;
+  transition: all 0.25s;
+  position: relative;
+  display: block;
+  z-index: 999;
+  border: none;
+}
+
+.hamburger:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  top: 0;
+  left: 0;
+  background: var(--text-accent);
+  transform: rotate(0);
+  transition: all 0.5s;
+}
+
+.hamburger-middle {
+  transform: translateY(7px);
+}
+.hamburger-bottom {
+  transform: translateY(14px);
+}
+
+.open {
+  transform: rotate(90deg);
+}
+
+.open .hamburger-top {
+  transform: rotate(45deg) translateY(6px) translateX(6px);
+}
+
+.open .hamburger-middle {
+  display: none;
+}
+
+.open .hamburger-bottom {
+  transform: rotate(-45deg) translateY(6px) translateX(-6px);
+}
+
+.hidden {
+  visibility: hidden;
+}
+
+.menu-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 8rem 0;
+  gap: 3.2rem;
+  background-color: var(--color-natural-100);
+  opacity: 0.95;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+.menu-item,
+.menu-item:link,
+.menu-item:visited,
+.menu-item:active {
+  font-size: 2.4rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.menu-item:hover {
+  color: var(--text-accent);
+  transform: translateY(-2px);
+}
+
 /* Main */
 .hero {
   display: flex;
@@ -366,6 +456,7 @@ h1 {
 .contact {
   display: flex;
   justify-content: space-between;
+  gap: 4rem;
 }
 
 .contact__details {
@@ -532,4 +623,86 @@ footer {
   color: var(--text-primary);
   margin-top: 4rem;
   text-align: center;
+}
+
+/* Media Query */
+@media (max-width: 75em) {
+  html {
+    font-size: 56.25%;
+  }
+
+  h1 {
+    font-size: 8.6rem;
+  }
+
+  .section__heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.6rem;
+  }
+  .work__container {
+    grid-template-columns: repeat(2, minmax(30rem, 1fr));
+    gap: 8rem;
+  }
+
+  .testimonials__container {
+    flex-direction: column;
+    gap: 6rem;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 6rem;
+  }
+}
+
+/* 900 px */
+@media (max-width: 56.25em) {
+  h1 {
+    font-size: 6.6rem;
+  }
+
+  h2 {
+    font-size: 5.6rem;
+  }
+  .section__label {
+    font-size: 1.2rem;
+  }
+
+  .work__container {
+    grid-template-columns: 1fr;
+    gap: 12rem;
+  }
+
+  .work__image--large {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .hero {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  .hero__image {
+    width: 100%;
+  }
+  .card__container {
+    flex-direction: column;
+  }
+  .about {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  .about figure {
+    order: 1;
+  }
+  .navigation__list,
+  .navigation .btn {
+    display: none;
+  }
+  .hamburger__wrapper {
+    display: block;
+  }
+}
+
+/* 600 px */
+@media (max-width: 37.5em) {
 }

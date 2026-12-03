@@ -23,19 +23,19 @@
       <!-- Navigation list -->
       <ul class="navigation__list">
         <li class="navigation__item">
-          <a href="#" class="navigation__link">Home</a>
+          <a href="#home" class="navigation__link">Home</a>
         </li>
         <li class="navigation__item">
-          <a href="#" class="navigation__link">Services</a>
+          <a href="#service" class="navigation__link">Services</a>
         </li>
         <li class="navigation__item">
-          <a href="#" class="navigation__link">Portfolio</a>
+          <a href="#portfolio" class="navigation__link">Portfolio</a>
         </li>
         <li class="navigation__item">
-          <a href="#" class="navigation__link">About</a>
+          <a href="#about" class="navigation__link">About</a>
         </li>
         <li class="navigation__item">
-          <a href="#" class="navigation__link">Contact</a>
+          <a href="#contact" class="navigation__link">Contact</a>
         </li>
       </ul>
       <!-- Button -->
@@ -56,11 +56,28 @@
           />
         </svg>
       </a>
+
+      <!--  Hambergur Button -->
+      <div class="hamburger__wrapper">
+        <button id="menu-btn" type="button" class="hamburger">
+          <span class="hamburger-top"></span>
+          <span class="hamburger-middle"></span>
+          <span class="hamburger-bottom"></span>
+        </button>
+      </div>
+
+      <!-- Mobie Menu -->
+      <div id="menu" class="menu-container hidden">
+        <a href="#home" class="menu-item">Home</a>
+        <a href="#service" class="menu-item">Service</a>
+        <a href="#portfolio" class="menu-item">Portfolio</a>
+        <a href="#about" class="menu-item">About</a>
+        <a href="#contact" class="menu-item">Contact</a>
+      </div>
     </nav>
-    <!-- **task Humberger Menu -->
 
     <!-- Main -->
-    <main class="section">
+    <main class="section" id="home">
       <!-- Contents & Image -->
       <div class="hero">
         <!-- Left Side -->
@@ -121,7 +138,7 @@
     </main>
 
     <!-- Studio Section  -->
-    <section class="section">
+    <section class="section" id="service">
       <!-- Section introduction -->
       <div>
         <p class="section__label">01 / What we do</p>
@@ -226,7 +243,7 @@
     </section>
 
     <!-- Selected Work -->
-    <section class="section work">
+    <section class="section work" id="portfolio">
       <div>
         <p class="section__label">02 / Selected work</p>
         <div class="section__heading">
@@ -348,7 +365,7 @@
     </section>
 
     <!-- About Section -->
-    <section class="section">
+    <section class="section" id="about">
       <div class="about">
         <!-- Image -->
         <figure>
@@ -429,7 +446,7 @@
     </section>
 
     <!-- Contact Section  -->
-    <section class="section">
+    <section class="section" id="contact">
       <div class="contact">
         <!-- Left side Contents -->
         <div>
